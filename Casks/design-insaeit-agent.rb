@@ -1,6 +1,6 @@
 cask "design-insaeit-agent" do
-  version "0.1.22"
-  sha256 "a7ba4dac00eaeea5c8dfcfe443c331b41cf31780a5c5ba7af556770d9d08def0" # replaced by scripts/release-macos.sh
+  version "0.1.23"
+  sha256 "2a595cac2fc9a6afadbd85dbee4f0a47e5be1494e2c7803ff2b0d8783497c29e" # replaced by scripts/release-macos.sh
 
   url "https://github.com/vineeth-arch/di-coding-agent/releases/download/v#{version}/Design-Insaeit-Agent-#{version}-arm64.dmg"
   name "Design Insaeit Agent"
